@@ -1,0 +1,42 @@
+/*styling for auth page */
+
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+.auth-bg1 {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+.auth-bg2 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  font-weight: 600;
+}
+
+.form-label {
+  color:#472767; 
+  font-weight: 500;
+}
+
+/* styling for dashboard page*/
+.navbar-dashboard .navbar-brand {
+  font-size: 1.5rem;
+  color: #2c3e50 !important;
+  letter-spacing: 0.5px;
+}
+/* Welcome Section */
+.welcome-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+.min-vh-100 {
+  min-height: 100vh;
+}
+/* Dashboard Wrapper */
+.dashboard-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
